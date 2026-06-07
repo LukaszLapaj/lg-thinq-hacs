@@ -1,0 +1,18 @@
+{
+  "domain": "lg_thinq",
+  "name": "LG ThinQ",
+  "version": "1.0.0",
+  "codeowners": ["@LukaszLapaj"],
+  "config_flow": true,
+  "dhcp": [
+    {
+      "macaddress": "34E6E6*"
+    }
+  ],
+  "documentation": "https://github.com/LukaszLapaj/lg-thinq-hacs",
+  "issue_tracker": "https://github.com/LukaszLapaj/lg-thinq-hacs/issues",
+  "integration_type": "hub",
+  "iot_class": "cloud_push",
+  "loggers": ["thinqconnect"],
+  "requirements": ["thinqconnect @ git+https://github.com/LukaszLapaj/pythinqconnect@ac-extras"]
+}
