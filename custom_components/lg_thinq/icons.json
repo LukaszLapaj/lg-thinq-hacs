@@ -46,7 +46,10 @@
               "auto": "mdi:fan-auto",
               "high": "mdi:fan-speed-3",
               "low": "mdi:fan-speed-1",
+              "low_mid": "mdi:fan-speed-1",
               "medium": "mdi:fan-speed-2",
+              "mid_high": "mdi:fan-speed-2",
+              "nature": "mdi:leaf",
               "power": "mdi:fan-chevron-up",
               "slow": "mdi:fan-chevron-down"
             }
